@@ -50,5 +50,11 @@ class ConvertTest(unittest.TestCase):
         self.assertEqual(terminal["terminal"]["blue"], "#6699cc")
 
 
+    def test_light_scheme_uses_sublime_default_sidebar(self):
+        theme, _ = convert_scheme('{"globals": {"background": "#ffffff", "foreground": "#333333", "caret": "#333333"}, "rules": []}')
+        self.assertEqual(theme["base"], "light")
+        self.assertEqual(theme["tokens"]["--sidebar"], "#ebedef")
+
+
 if __name__ == "__main__":
     unittest.main()
