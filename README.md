@@ -8,6 +8,12 @@ The five color schemes that ship with Sublime Text 4, as Orca app themes and ter
 - Sublime Celeste (Sublime 4) (light)
 - Sublime Sixteen (Sublime 4) (light)
 
+## Install
+
+```sh
+orca plugin install waywho/orca-sublime-themes
+```
+
 Choose a theme under Settings → Appearance. Its terminal colors are offered with it.
 
 ## Regenerate
