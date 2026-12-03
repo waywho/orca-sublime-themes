@@ -34,6 +34,10 @@ class ConvertTest(unittest.TestCase):
         self.assertEqual(theme["base"], "dark")
         self.assertEqual(theme["tokens"]["--background"], "#303841")
         self.assertEqual(theme["tokens"]["--foreground"], "#ffffff")
+        self.assertEqual(theme["tokens"]["--sidebar"], "#ebedef")
+        self.assertEqual(theme["tokens"]["--sidebar-foreground"], "#333333")
+        self.assertEqual(theme["tokens"]["--tab-bar"], "#6a7076")
+        self.assertEqual(theme["tokens"]["--tab-active"], "#303841")
         self.assertEqual(theme["tokenColors"][0], {
             "scope": ["comment", "punctuation.definition.comment"],
             "settings": {"foreground": "#ff0000", "fontStyle": "italic"},

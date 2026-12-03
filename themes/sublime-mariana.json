@@ -8,7 +8,18 @@
     "--primary": "#5c99d6",
     "--primary-foreground": "#000000",
     "--muted-foreground": "#a6acb9",
-    "--sidebar": "#272e35"
+    "--editor-selection": "#596673b2",
+    "--sidebar": "#ebedef",
+    "--sidebar-foreground": "#333333",
+    "--sidebar-accent": "#c7cbd1",
+    "--sidebar-accent-foreground": "#0d0d0d",
+    "--sidebar-border": "#d5d8dd",
+    "--tab-bar": "#6a7076",
+    "--tab-active": "#303841",
+    "--tab-active-foreground": "#ffffff",
+    "--tab-inactive": "#6a7076",
+    "--tab-inactive-foreground": "#ffffff",
+    "--tab-active-indicator": "#5c99d6"
   },
   "tokenColors": [
     {
