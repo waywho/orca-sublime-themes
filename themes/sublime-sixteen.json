@@ -7,7 +7,7 @@
     "--foreground": "#545454",
     "--primary": "#383838",
     "--primary-foreground": "#ffffff",
-    "--muted-foreground": "#b8b8b8",
+    "--muted-foreground": "#666666",
     "--editor-selection": "#edededb2",
     "--sidebar": "#ebedef",
     "--tab-bar": "#bfbfbf",

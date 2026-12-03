@@ -105,7 +105,7 @@ def convert_scheme(text):
             "--foreground": foreground,
             "--primary": accent[:7],
             "--primary-foreground": "#000000" if not is_dark(accent) else "#ffffff",
-            "--muted-foreground": comment,
+            "--muted-foreground": comment if dark else "#666666",
             "--editor-selection": resolve(globals_["selection"]) if "selection" in globals_ else blend(background, foreground, 0.2),
             # Sublime's light sidebar (Default.sublime-theme: sidebar_bg) is unreadable in dark Orca themes,
             # which draw project names in --foreground, not --sidebar-foreground.

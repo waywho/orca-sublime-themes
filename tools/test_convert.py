@@ -54,6 +54,7 @@ class ConvertTest(unittest.TestCase):
         theme, _ = convert_scheme('{"globals": {"background": "#ffffff", "foreground": "#333333", "caret": "#333333"}, "rules": []}')
         self.assertEqual(theme["base"], "light")
         self.assertEqual(theme["tokens"]["--sidebar"], "#ebedef")
+        self.assertEqual(theme["tokens"]["--muted-foreground"], "#666666")
 
 
 if __name__ == "__main__":
