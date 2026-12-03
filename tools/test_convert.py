@@ -34,7 +34,7 @@ class ConvertTest(unittest.TestCase):
         self.assertEqual(theme["base"], "dark")
         self.assertEqual(theme["tokens"]["--background"], "#303841")
         self.assertEqual(theme["tokens"]["--foreground"], "#ffffff")
-        self.assertEqual(theme["tokens"]["--sidebar"], "#4f565e")
+        self.assertEqual(theme["tokens"]["--sidebar"], "#272e35")
         self.assertNotIn("--sidebar-foreground", theme["tokens"])
         self.assertEqual(theme["tokens"]["--tab-bar"], "#6a7076")
         self.assertEqual(theme["tokens"]["--tab-active"], "#303841")

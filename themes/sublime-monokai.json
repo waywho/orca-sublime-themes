@@ -9,7 +9,7 @@
     "--primary-foreground": "#000000",
     "--muted-foreground": "#74705d",
     "--editor-selection": "#555449b2",
-    "--sidebar": "#484944",
+    "--sidebar": "#21221d",
     "--tab-bar": "#646561",
     "--tab-active": "#282923",
     "--tab-active-foreground": "#ffffff",
