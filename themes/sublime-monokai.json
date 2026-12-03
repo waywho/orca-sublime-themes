@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 1,
+  "base": "dark",
+  "tokens": {
+    "--background": "#282923",
+    "--editor-surface": "#282923",
+    "--foreground": "#f8f8f2",
+    "--primary": "#f8f8f1",
+    "--primary-foreground": "#000000",
+    "--muted-foreground": "#74705d",
+    "--sidebar": "#21221d"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment"
+      ],
+      "settings": {
+        "foreground": "#74705d"
+      }
+    },
+    {
+      "scope": [
+        "string"
+      ],
+      "settings": {
+        "foreground": "#e7db74"
+      }
+    },
+    {
+      "scope": [
+        "meta.mapping.key string",
+        "meta.mapping.key meta.mapping.key string"
+      ],
+      "settings": {
+        "foreground": "#fd9621"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric"
+      ],
+      "settings": {
+        "foreground": "#ac80ff"
+      }
+    },
+    {
+      "scope": [
+        "storage.type.numeric"
+      ],
+      "settings": {
+        "foreground": "#67d8ef",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#ac80ff"
+      }
+    },
+    {
+      "scope": [
+        "constant.character",
+        "constant.other"
+      ],
+      "settings": {
+        "foreground": "#ac80ff"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "source.c++ keyword.operator",
+        "source.objc keyword.operator",
+        "source.objc++ keyword.operator)",
+        "keyword.operator.word",
+        "source.ruby keyword.declaration"
+      ],
+      "settings": {
+        "foreground": "#f92472"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.annotation"
+      ],
+      "settings": {
+        "foreground": "#f92472"
+      }
+    },
+    {
+      "scope": [
+        "variable.other.dollar.only.js"
+      ],
+      "settings": {
+        "foreground": "#f92472"
+      }
+    },
+    {
+      "scope": [
+        "storage"
+      ],
+      "settings": {
+        "foreground": "#f92472"
+      }
+    },
+    {
+      "scope": [
+        "storage.type"
+      ],
+      "settings": {
+        "foreground": "#67d8ef",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "entity.name",
+        "entity.name.section",
+        "entity.name.tag",
+        "entity.name.label)"
+      ],
+      "settings": {
+        "foreground": "#a6e22c"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.inherited-class"
+      ],
+      "settings": {
+        "foreground": "#a6e22c",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter",
+        "source.c++",
+        "source.objc",
+        "source.objc++)"
+      ],
+      "settings": {
+        "foreground": "#fd9621",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "variable.language"
+      ],
+      "settings": {
+        "foreground": "#fd9621",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "meta.mapping.key string.unquoted"
+      ],
+      "settings": {
+        "foreground": "#f92472"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "#a6e22c"
+      }
+    },
+    {
+      "scope": [
+        "variable.function",
+        "variable.annotation"
+      ],
+      "settings": {
+        "foreground": "#67d8ef"
+      }
+    },
+    {
+      "scope": [
+        "support.function",
+        "support.macro"
+      ],
+      "settings": {
+        "foreground": "#67d8ef"
+      }
+    },
+    {
+      "scope": [
+        "support.constant"
+      ],
+      "settings": {
+        "foreground": "#67d8ef"
+      }
+    },
+    {
+      "scope": [
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#67d8ef",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "invalid"
+      ],
+      "settings": {
+        "foreground": "#f8f8f1"
+      }
+    },
+    {
+      "scope": [
+        "invalid.deprecated"
+      ],
+      "settings": {
+        "foreground": "#f8f8f1"
+      }
+    },
+    {
+      "scope": [
+        "meta.structure.dictionary.json string.quoted.double.json"
+      ],
+      "settings": {
+        "foreground": "#d0d0c3"
+      }
+    },
+    {
+      "scope": [
+        "string.unquoted.yaml"
+      ],
+      "settings": {
+        "foreground": "#f8f8f2"
+      }
+    },
+    {
+      "scope": [
+        "meta.diff",
+        "meta.diff.header"
+      ],
+      "settings": {
+        "foreground": "#74705d"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading punctuation.definition.heading"
+      ],
+      "settings": {
+        "foreground": "#fd9621"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading.1 punctuation.definition.heading"
+      ],
+      "settings": {
+        "foreground": "#f92472"
+      }
+    },
+    {
+      "scope": [
+        "markup.underline.link"
+      ],
+      "settings": {
+        "foreground": "#67d8ef"
+      }
+    },
+    {
+      "scope": [
+        "punctuation.definition.thematic-break"
+      ],
+      "settings": {
+        "foreground": "#74705d"
+      }
+    },
+    {
+      "scope": [
+        "markup.quote punctuation.definition.blockquote"
+      ],
+      "settings": {
+        "foreground": "#74705d"
+      }
+    },
+    {
+      "scope": [
+        "markup.list.numbered.bullet"
+      ],
+      "settings": {
+        "foreground": "#ac80ff"
+      }
+    },
+    {
+      "scope": [
+        "markup.list.unnumbered.bullet",
+        "(markup.list.numbered punctuation.definition)"
+      ],
+      "settings": {
+        "foreground": "#f7f7f7ab"
+      }
+    },
+    {
+      "scope": [
+        "markup.raw punctuation.definition.raw"
+      ],
+      "settings": {
+        "foreground": "#f7f7f7ab"
+      }
+    },
+    {
+      "scope": [
+        "text & (punctuation.definition.italic",
+        "punctuation.definition.bold",
+        "punctuation.definition.raw",
+        "punctuation.definition.link",
+        "punctuation.definition.metadata",
+        "punctuation.definition.image",
+        "punctuation.separator.table-cell",
+        "punctuation.section.table-header",
+        "punctuation.definition.constant)"
+      ],
+      "settings": {
+        "foreground": "#f7f7f7ab"
+      }
+    },
+    {
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#f92472"
+      }
+    },
+    {
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#a6e22c"
+      }
+    },
+    {
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#e7db74"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric.line-number.find-in-files"
+      ],
+      "settings": {
+        "foreground": "#ac80ffa1"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.filename"
+      ],
+      "settings": {
+        "foreground": "#e7db74"
+      }
+    },
+    {
+      "scope": [
+        "message.error"
+      ],
+      "settings": {
+        "foreground": "#f83535"
+      }
+    },
+    {
+      "scope": [
+        "message.warning"
+      ],
+      "settings": {
+        "foreground": "#fd9621"
+      }
+    },
+    {
+      "scope": [
+        "message.info"
+      ],
+      "settings": {
+        "foreground": "#67d8ef"
+      }
+    }
+  ]
+}

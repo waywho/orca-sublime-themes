@@ -1,0 +1,27 @@
+{
+  "manifestVersion": 2,
+  "id": "sublime-themes",
+  "name": "Sublime Text Themes",
+  "version": "0.1.0",
+  "description": "The five color schemes that ship with Sublime Text 4: Mariana, Monokai, Breakers, Celeste and Sixteen.",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      { "id": "sublime-mariana", "title": "Sublime Mariana (Sublime 4)", "path": "themes/sublime-mariana.json" },
+      { "id": "sublime-monokai", "title": "Sublime Monokai (Sublime 4)", "path": "themes/sublime-monokai.json" },
+      { "id": "sublime-breakers", "title": "Sublime Breakers (Sublime 4)", "path": "themes/sublime-breakers.json" },
+      { "id": "sublime-celeste", "title": "Sublime Celeste (Sublime 4)", "path": "themes/sublime-celeste.json" },
+      { "id": "sublime-sixteen", "title": "Sublime Sixteen (Sublime 4)", "path": "themes/sublime-sixteen.json" }
+    ],
+    "terminalThemes": [
+      { "id": "sublime-mariana", "title": "Sublime Mariana (Sublime 4)", "path": "terminal/sublime-mariana.json" },
+      { "id": "sublime-monokai", "title": "Sublime Monokai (Sublime 4)", "path": "terminal/sublime-monokai.json" },
+      { "id": "sublime-breakers", "title": "Sublime Breakers (Sublime 4)", "path": "terminal/sublime-breakers.json" },
+      { "id": "sublime-celeste", "title": "Sublime Celeste (Sublime 4)", "path": "terminal/sublime-celeste.json" },
+      { "id": "sublime-sixteen", "title": "Sublime Sixteen (Sublime 4)", "path": "terminal/sublime-sixteen.json" }
+    ]
+  }
+}
