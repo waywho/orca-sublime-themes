@@ -4,6 +4,8 @@
   "name": "Sublime Text Themes",
   "version": "0.1.0",
   "description": "The five color schemes that ship with Sublime Text 4: Mariana, Monokai, Breakers, Celeste and Sixteen.",
+  "license": "MIT",
+  "repository": "https://github.com/waywho/orca-sublime-themes",
   "engines": {
     "orca": ">=1.4.246"
   },

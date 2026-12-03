@@ -31,4 +31,18 @@ Sublime color schemes have no terminal palette. The converter picks each ANSI co
 
 ## Attribution
 
-The colors come from Sublime Text's `Color Scheme - Default` package, © Sublime HQ Pty Ltd. Mariana is by Sublime HQ and Dmitri Voronianski. Check the Sublime Text license before you publish this plugin.
+The colors come from the color schemes in Sublime Text's `Color Scheme - Default` package. Each scheme names its authors:
+
+| Theme | Authors |
+|---|---|
+| Mariana | Sublime HQ Pty Ltd, Dmitri Voronianski |
+| Monokai | Sublime HQ Pty Ltd, Wimer Hazenberg |
+| Breakers | Sublime HQ Pty Ltd, Dmitri Voronianski |
+| Celeste | Sublime HQ Pty Ltd |
+| Sixteen | Sublime HQ Pty Ltd, Chris Kempson |
+
+The light sidebar and the tab bar colors come from Sublime Text's `Default.sublime-theme`, © Sublime HQ Pty Ltd. This project is not made or endorsed by Sublime HQ.
+
+## License
+
+The converter and the plugin files are released under the [MIT License](LICENSE). The MIT License does not cover the original color schemes, which stay with their authors.
