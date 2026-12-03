@@ -13,15 +13,6 @@ from pathlib import Path
 DEFAULT_PACKAGE = "/Applications/Sublime Text.app/Contents/MacOS/Packages/Color Scheme - Default.sublime-package"
 NAMED_COLORS = {"black": "#000000", "white": "#ffffff"}
 FONT_STYLES = {"bold", "italic", "underline", "strikethrough"}
-# Sublime's "Default" UI theme draws the same light sidebar for every color scheme
-# (Theme - Default.sublime-package, Default.sublime-theme: sidebar_bg, sidebar_label, sidebar_row_selected).
-SIDEBAR_TOKENS = {
-    "--sidebar": "hsl(215, 10%, 93%)",
-    "--sidebar-foreground": "hsl(0, 0%, 20%)",
-    "--sidebar-accent": "hsl(215, 10%, 80%)",
-    "--sidebar-accent-foreground": "hsl(0, 0%, 5%)",
-    "--sidebar-border": "hsl(215, 10%, 85%)",
-}
 ANSI_HUES = {"red": 0, "yellow": 55, "green": 120, "cyan": 180, "blue": 215, "magenta": 300}
 
 
@@ -116,7 +107,9 @@ def convert_scheme(text):
             "--primary-foreground": "#000000" if not is_dark(accent) else "#ffffff",
             "--muted-foreground": comment,
             "--editor-selection": resolve(globals_["selection"]) if "selection" in globals_ else blend(background, foreground, 0.2),
-            **{token: to_hex(color) for token, color in SIDEBAR_TOKENS.items()},
+            # Adaptive.sublime-theme: dark_bg and light_bg. Sublime's light "Default" sidebar is unreadable
+            # in Orca, which draws project names in --foreground, not --sidebar-foreground.
+            "--sidebar": blend(background, "#ffffff", 0.15) if dark else blend(background, "#000000", 0.10),
             "--tab-bar": tab_bar,
             "--tab-active": background,
             "--tab-active-foreground": "#ffffff" if dark else "#333333",
